@@ -1,0 +1,77 @@
+new_level
+field_size 15 15
+field_cells
+111111111222211
+111111111111111
+111000000001111
+111111122222221
+111000000000111
+111111111111111
+111111001111133
+111111111111133
+111100000113333
+111111111111333
+111111111111133
+111000000000011
+112221111111111
+111211111111111
+111222221111111
+player_robot 7 7
+ally_robot 2 2
+ally_robot 13 14
+enemy_robot 3 2 1
+enemy_robot 10 7 1
+enemy_robot 12 13 1
+cell_status 8 1 1
+cell_status 13 8 4
+cell_status 13 13 2
+cell_status 3 1 2
+end_level
+
+new_level
+field_size 10 10
+field_cells
+1111111111
+1111111111
+1111111111
+1111111111
+1111111111
+1111111111
+1111111111
+1111111111
+1111111111
+1111111111
+player_robot 7 7
+ally_robot 3 6
+enemy_robot 9 8 3
+enemy_robot 4 1 2
+enemy_robot 7 0 3
+cell_status 5 8 1
+cell_status 0 0 2
+cell_status 8 1 3
+cell_status 2 8 3
+factory 2 2 6 2
+end_level
+
+new_level
+field_size 8 15
+field_cells
+111111111222211
+111111111111111
+111044440001111
+111111122222221
+111000111111111
+111111111111111
+111111001111133
+111111111111133
+player_robot 7 7
+enemy_robot 0 1 1
+enemy_robot 1 13 1
+enemy_robot 3 12 2
+cell_status 1 4 3
+cell_status 3 9 0
+cell_status 5 2 4
+cell_status 6 12 2
+factory 0 5 12 1
+factory 6 0 15 1
+end_level
